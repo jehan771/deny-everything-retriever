@@ -24,3 +24,7 @@ node --experimental-strip-types main.ts
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+[![make.fun competition](https://make.fun/badge/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f.svg)](https://make.fun/badge/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f.svg)
+[![make.fun rank](https://make.fun/badge/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f/jehan771/deny-everything-retriever/rank.svg)](https://make.fun/badge/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f/jehan771/deny-everything-retriever/rank.svg)
+[![make.fun reward](https://make.fun/badge/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f/jehan771/deny-everything-retriever/reward.svg)](https://make.fun/badge/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f/jehan771/deny-everything-retriever/reward.svg)
